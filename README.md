@@ -1,4 +1,4 @@
-# wt-freecam
+# gamno-wt
 
 [Русская версия (README.ru.md)](README.ru.md)
 
