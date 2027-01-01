@@ -8,6 +8,20 @@ Open-source C++20/x64 internal Free Camera and Ordnance ESP overlay (DirectX 11 
 >
 > This tool works **ONLY with anti-cheat disabled** (for example, Test Drive, Custom Battles, replays, or launching `aces.exe` without anti-cheat). It contains no anti-cheat bypass and is distributed strictly as source code with no prebuilt binaries.
 
+## Screenshots
+
+| Free Cam menu | ESP menu |
+| --- | --- |
+| ![Free Cam menu](docs/screenshots/menu-freecam.jpg) | ![ESP menu](docs/screenshots/menu-esp.jpg) |
+
+| Free Camera in action | Incoming SAM / Missile ESP (`[INCOMING]`) |
+| --- | --- |
+| ![Free Camera](docs/screenshots/freecam-active.jpg) | ![Incoming Missile ESP](docs/screenshots/missile-incoming.jpg) |
+
+| Tank APFSDS & sabot ESP | Aircraft 20mm cannon burst ESP |
+| --- | --- |
+| ![Tank Shell ESP](docs/screenshots/shell-apfsds.jpg) | ![Aircraft Cannon ESP](docs/screenshots/cannon-burst.jpg) |
+
 ## Verified Target Build
 
 - **War Thunder**: `2.63.0.54` (`aces.exe`, x64)

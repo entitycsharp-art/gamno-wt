@@ -8,6 +8,20 @@ Open-source C++20/x64 внутренний инструмент для **War Thu
 >
 > Проект работает **исключительно с выключенным античитом** (пробный выезд / полигон, пользовательские бои, повторы или запуск `aces.exe` без античита). В проекте нет обхода античита. Распространяется строго в виде исходного кода — готовые исполняемые файлы (`.dll` / `.exe`) не публикуются.
 
+## Скриншоты
+
+| Меню Free Cam | Меню ESP |
+| --- | --- |
+| ![Меню Free Cam](docs/screenshots/menu-freecam.jpg) | ![Меню ESP](docs/screenshots/menu-esp.jpg) |
+
+| Свободная камера в бою | Входящая ЗУР / Missile ESP (`[INCOMING]`) |
+| --- | --- |
+| ![Свободная камера](docs/screenshots/freecam-active.jpg) | ![Missile ESP](docs/screenshots/missile-incoming.jpg) |
+
+| Танковый ОБПС и поддоны ESP | Очередь 20-мм авиапушки ESP |
+| --- | --- |
+| ![Снаряд ОБПС](docs/screenshots/shell-apfsds.jpg) | ![Авиапушка ESP](docs/screenshots/cannon-burst.jpg) |
+
 ## Проверенная версия клиента
 
 - **War Thunder**: `2.63.0.54` (`aces.exe`, x64)
